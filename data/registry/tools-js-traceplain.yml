@@ -1,0 +1,26 @@
+# cSpell:ignore genai Traceplain
+title: Traceplain Agent Review Action
+registryType: utilities
+language: js
+tags:
+  - ai
+  - genai
+  - github-actions
+  - human-review
+  - otlp
+  - traces
+  - viewer
+urls:
+  repo: https://github.com/harmonicfutures/traceplain-review-action
+  docs: https://github.com/harmonicfutures/traceplain-review-action#readme
+license: MIT
+description:
+  Runner-local GitHub Action that turns OpenTelemetry OTLP/JSON traces into
+  bounded, evidence-labelled Markdown for human review without sending the trace
+  to Traceplain.
+authors:
+  - name: Harmonic Futures
+    url: https://github.com/harmonicfutures
+createdAt: 2026-08-13
+isNative: false
+isFirstParty: false
